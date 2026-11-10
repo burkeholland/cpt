@@ -1,4 +1,4 @@
-﻿# cpt installer for Windows/PowerShell
+# cpt installer for Windows/PowerShell
 # Usage: irm https://raw.githubusercontent.com/burkeholland/cpt/main/install.ps1 | iex
 $ErrorActionPreference = 'Stop'
 
